@@ -33,6 +33,7 @@ Every project here has tests, screenshots and a README that explains how it work
 | [**Typecast**](https://github.com/monsefknk/Typecast) | JSON → Swift `Codable` generator with its own JSON parser |
 | [**Deckdown**](https://github.com/monsefknk/Deckdown) | Markdown → self-contained HTML slide decks |
 | [**GitPulse**](https://github.com/monsefknk/GitPulse) | A git repository's rhythm in your terminal |
+| [**Stamp**](https://github.com/monsefknk/Stamp) | Swift macros: `@PublicInit`, compile-time checked `#hex` and `#url` literals |
 | [**Wire**](https://github.com/monsefknk/Wire) | Dependency-free HTTP/1.1 server: parser, router, middleware, pipelining |
 | [**Lingo**](https://github.com/monsefknk/Lingo) | Linter for Xcode String Catalogs: missing translations, broken placeholders |
 | [**Cadence**](https://github.com/monsefknk/Cadence) | Cron expressions explained in plain English, with next run times |
