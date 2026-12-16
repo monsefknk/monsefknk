@@ -21,6 +21,7 @@ Every project here has tests, screenshots and a README that explains how it work
 | [**Nimbus**](https://github.com/monsefknk/Nimbus) | Weather app with async/await networking |
 | [**CometHop**](https://github.com/monsefknk/CometHop) | Original SpriteKit arcade game about orbiting planets |
 | [**Twins**](https://github.com/monsefknk/Twins) | macOS duplicate-file finder that reads as little as possible, and only uses the Trash |
+| [**Neat**](https://github.com/monsefknk/Neat) | iPhone sketchpad that snaps rough strokes into clean shapes using plain geometry, no ML |
 | [**RegexLab**](https://github.com/monsefknk/RegexLab) | macOS regex workbench with live highlighting and plain-English explanations |
 | [**Clipstack**](https://github.com/monsefknk/Clipstack) | macOS menu-bar clipboard history that skips anything password managers mark as secret |
 
