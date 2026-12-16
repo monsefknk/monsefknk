@@ -20,6 +20,7 @@ Every project here has tests, screenshots and a README that explains how it work
 | [**Ember**](https://github.com/monsefknk/Ember) | Habit tracker with streaks, heat map, Swift Charts and Siri (App Intents) |
 | [**Nimbus**](https://github.com/monsefknk/Nimbus) | Weather app with async/await networking |
 | [**CometHop**](https://github.com/monsefknk/CometHop) | Original SpriteKit arcade game about orbiting planets |
+| [**Brim**](https://github.com/monsefknk/Brim) | MacBook notch app: focus timer, file shelf and live peeks, using public APIs only |
 | [**Twins**](https://github.com/monsefknk/Twins) | macOS duplicate-file finder that reads as little as possible, and only uses the Trash |
 | [**Neat**](https://github.com/monsefknk/Neat) | iPhone sketchpad that snaps rough strokes into clean shapes using plain geometry, no ML |
 | [**RegexLab**](https://github.com/monsefknk/RegexLab) | macOS regex workbench with live highlighting and plain-English explanations |
