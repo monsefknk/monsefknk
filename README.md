@@ -5,6 +5,18 @@ Every project here has tests, screenshots and a README that explains how it work
 
 🌐 **Portfolio:** [monsefknk.github.io](https://monsefknk.github.io)
 
+#### 💻 Laptop utilities
+
+Small, open-source fixes for everyday Mac annoyances: native, public APIs only, nearly zero CPU while idle.
+
+| | |
+|---|---|
+| [**Doze**](https://github.com/monsefknk/Doze) | Why won't my Mac sleep? Plain-English sleep blockers, plus what drained the battery overnight |
+| [**Hush**](https://github.com/monsefknk/Hush) | One shortcut mutes every microphone (tap to toggle, hold to talk) and shows who's listening |
+| [**Harbor**](https://github.com/monsefknk/Harbor) | Every dev server on localhost in the menu bar: project, stack and LAN exposure, then open or stop it |
+| [**Scrub**](https://github.com/monsefknk/Scrub) | CLI for macOS and Linux that reclaims stale `node_modules`, `target`, `.build`, DerivedData and venvs |
+| [**Brim**](https://github.com/monsefknk/Brim) | MacBook notch app: focus timer, file shelf and live peeks, using public APIs only |
+
 #### 📱 Apps
 
 | | |
@@ -20,7 +32,6 @@ Every project here has tests, screenshots and a README that explains how it work
 | [**Ember**](https://github.com/monsefknk/Ember) | Habit tracker with streaks, heat map, Swift Charts and Siri (App Intents) |
 | [**Nimbus**](https://github.com/monsefknk/Nimbus) | Weather app with async/await networking |
 | [**CometHop**](https://github.com/monsefknk/CometHop) | Original SpriteKit arcade game about orbiting planets |
-| [**Brim**](https://github.com/monsefknk/Brim) | MacBook notch app: focus timer, file shelf and live peeks, using public APIs only |
 | [**Twins**](https://github.com/monsefknk/Twins) | macOS duplicate-file finder that reads as little as possible, and only uses the Trash |
 | [**Neat**](https://github.com/monsefknk/Neat) | iPhone sketchpad that snaps rough strokes into clean shapes using plain geometry, no ML |
 | [**RegexLab**](https://github.com/monsefknk/RegexLab) | macOS regex workbench with live highlighting and plain-English explanations |
