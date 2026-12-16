@@ -14,12 +14,12 @@ Every project here has tests, screenshots and a README that explains how it work
 | [**Pathfinder**](https://github.com/monsefknk/Pathfinder) | Watch BFS, DFS, Dijkstra, A\* and Greedy search explore a maze |
 | [**Recall**](https://github.com/monsefknk/Recall) | Spaced-repetition flashcards (SM-2) with a 3D card flip |
 | [**Ratio**](https://github.com/monsefknk/Ratio) | Recipe scaler with a natural-language ingredient parser |
-| [**Tabby**](https://github.com/monsefknk/Tabby) | Split expenses and settle up in the fewest payments |
+| [**Tabby**](https://github.com/monsefknk/Tabby) | Split group expenses to the cent and see who pays whom |
 | [**Ember**](https://github.com/monsefknk/Ember) | Habit tracker with streaks, heat map and Swift Charts |
 | [**Nimbus**](https://github.com/monsefknk/Nimbus) | Weather app with async/await networking |
 | [**CometHop**](https://github.com/monsefknk/CometHop) | Original SpriteKit arcade game about orbiting planets |
 | [**RegexLab**](https://github.com/monsefknk/RegexLab) | macOS regex workbench with live highlighting and plain-English explanations |
-| [**Clipstack**](https://github.com/monsefknk/Clipstack) | macOS menu-bar clipboard history that never stores passwords |
+| [**Clipstack**](https://github.com/monsefknk/Clipstack) | macOS menu-bar clipboard history that skips anything password managers mark as secret |
 
 #### 🛠 Packages & tools
 
