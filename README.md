@@ -1,0 +1,38 @@
+### Hi, I'm Monsef 👋
+
+I build native apps and developer tools with **Swift and SwiftUI**, and before that, projects in Python.
+Every project here has tests, screenshots and a README that explains how it works.
+
+🌐 **Portfolio:** [monsefknk.github.io](https://monsefknk.github.io)
+
+#### 📱 Apps
+
+| | |
+|---|---|
+| [**Nine**](https://github.com/monsefknk/Nine) | Sudoku with explained hints and puzzles proven to have one solution |
+| [**Contrast**](https://github.com/monsefknk/Contrast) | WCAG contrast checker that finds the nearest passing colour (OKLCH) |
+| [**Pathfinder**](https://github.com/monsefknk/Pathfinder) | Watch BFS, DFS, Dijkstra, A\* and Greedy search explore a maze |
+| [**Recall**](https://github.com/monsefknk/Recall) | Spaced-repetition flashcards (SM-2) with a 3D card flip |
+| [**Ratio**](https://github.com/monsefknk/Ratio) | Recipe scaler with a natural-language ingredient parser |
+| [**Tabby**](https://github.com/monsefknk/Tabby) | Split expenses and settle up in the fewest payments |
+| [**Ember**](https://github.com/monsefknk/Ember) | Habit tracker with streaks, heat map and Swift Charts |
+| [**Nimbus**](https://github.com/monsefknk/Nimbus) | Weather app with async/await networking |
+| [**CometHop**](https://github.com/monsefknk/CometHop) | Original SpriteKit arcade game about orbiting planets |
+| [**RegexLab**](https://github.com/monsefknk/RegexLab) | macOS regex workbench with live highlighting and plain-English explanations |
+| [**Clipstack**](https://github.com/monsefknk/Clipstack) | macOS menu-bar clipboard history that never stores passwords |
+
+#### 🛠 Packages & tools
+
+| | |
+|---|---|
+| [**Palette**](https://github.com/monsefknk/Palette) | ⌘K command palette + fzf-style fuzzy matcher (DP, verified by brute force) |
+| [**Diffable**](https://github.com/monsefknk/Diffable) | Myers' O(ND) diff algorithm with SwiftUI diff views |
+| [**Typecast**](https://github.com/monsefknk/Typecast) | JSON → Swift `Codable` generator with its own JSON parser |
+| [**Deckdown**](https://github.com/monsefknk/Deckdown) | Markdown → self-contained HTML slide decks |
+| [**GitPulse**](https://github.com/monsefknk/GitPulse) | A git repository's rhythm in your terminal |
+| [**Cadence**](https://github.com/monsefknk/Cadence) | Cron expressions explained in plain English, with next run times |
+| [**Semver**](https://github.com/monsefknk/Semver) | Strict SemVer 2.0.0: precedence, npm-style ranges, bumping |
+| [**FormRules**](https://github.com/monsefknk/FormRules) | Type-safe form validation with result builders |
+| [**Sortie**](https://github.com/monsefknk/Sortie) | Folder organizer CLI with dry-run and undo |
+
+**Tools I use:** Swift · SwiftUI · SwiftData · Swift Charts · SpriteKit · AppKit · Swift Testing · Swift Package Manager · Python
