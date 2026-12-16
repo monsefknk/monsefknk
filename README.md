@@ -10,6 +10,7 @@ Every project here has tests, screenshots and a README that explains how it work
 | | |
 |---|---|
 | [**Nine**](https://github.com/monsefknk/Nine) | Sudoku with explained hints and puzzles proven to have one solution |
+| [**Euclid**](https://github.com/monsefknk/Euclid) | Drum machine built on Euclidean rhythms, with sample-accurate audio |
 | [**Lens**](https://github.com/monsefknk/Lens) | On-device AI: reads text, labels scenes and scans codes with Apple Vision |
 | [**Contrast**](https://github.com/monsefknk/Contrast) | WCAG contrast checker that finds the nearest passing colour (OKLCH) |
 | [**Pathfinder**](https://github.com/monsefknk/Pathfinder) | Watch BFS, DFS, Dijkstra, A\* and Greedy search explore a maze |
@@ -31,6 +32,7 @@ Every project here has tests, screenshots and a README that explains how it work
 | [**Typecast**](https://github.com/monsefknk/Typecast) | JSON → Swift `Codable` generator with its own JSON parser |
 | [**Deckdown**](https://github.com/monsefknk/Deckdown) | Markdown → self-contained HTML slide decks |
 | [**GitPulse**](https://github.com/monsefknk/GitPulse) | A git repository's rhythm in your terminal |
+| [**Wire**](https://github.com/monsefknk/Wire) | Dependency-free HTTP/1.1 server: parser, router, middleware, pipelining |
 | [**Lingo**](https://github.com/monsefknk/Lingo) | Linter for Xcode String Catalogs: missing translations, broken placeholders |
 | [**Cadence**](https://github.com/monsefknk/Cadence) | Cron expressions explained in plain English, with next run times |
 | [**Semver**](https://github.com/monsefknk/Semver) | Strict SemVer 2.0.0: precedence, npm-style ranges, bumping |
