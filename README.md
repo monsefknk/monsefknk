@@ -10,12 +10,13 @@ Every project here has tests, screenshots and a README that explains how it work
 | | |
 |---|---|
 | [**Nine**](https://github.com/monsefknk/Nine) | Sudoku with explained hints and puzzles proven to have one solution |
+| [**Lens**](https://github.com/monsefknk/Lens) | On-device AI: reads text, labels scenes and scans codes with Apple Vision |
 | [**Contrast**](https://github.com/monsefknk/Contrast) | WCAG contrast checker that finds the nearest passing colour (OKLCH) |
 | [**Pathfinder**](https://github.com/monsefknk/Pathfinder) | Watch BFS, DFS, Dijkstra, A\* and Greedy search explore a maze |
 | [**Recall**](https://github.com/monsefknk/Recall) | Spaced-repetition flashcards (SM-2) with a 3D card flip |
 | [**Ratio**](https://github.com/monsefknk/Ratio) | Recipe scaler with a natural-language ingredient parser |
 | [**Tabby**](https://github.com/monsefknk/Tabby) | Split group expenses to the cent and see who pays whom |
-| [**Ember**](https://github.com/monsefknk/Ember) | Habit tracker with streaks, heat map and Swift Charts |
+| [**Ember**](https://github.com/monsefknk/Ember) | Habit tracker with streaks, heat map, Swift Charts and Siri (App Intents) |
 | [**Nimbus**](https://github.com/monsefknk/Nimbus) | Weather app with async/await networking |
 | [**CometHop**](https://github.com/monsefknk/CometHop) | Original SpriteKit arcade game about orbiting planets |
 | [**RegexLab**](https://github.com/monsefknk/RegexLab) | macOS regex workbench with live highlighting and plain-English explanations |
@@ -30,6 +31,7 @@ Every project here has tests, screenshots and a README that explains how it work
 | [**Typecast**](https://github.com/monsefknk/Typecast) | JSON → Swift `Codable` generator with its own JSON parser |
 | [**Deckdown**](https://github.com/monsefknk/Deckdown) | Markdown → self-contained HTML slide decks |
 | [**GitPulse**](https://github.com/monsefknk/GitPulse) | A git repository's rhythm in your terminal |
+| [**Lingo**](https://github.com/monsefknk/Lingo) | Linter for Xcode String Catalogs: missing translations, broken placeholders |
 | [**Cadence**](https://github.com/monsefknk/Cadence) | Cron expressions explained in plain English, with next run times |
 | [**Semver**](https://github.com/monsefknk/Semver) | Strict SemVer 2.0.0: precedence, npm-style ranges, bumping |
 | [**FormRules**](https://github.com/monsefknk/FormRules) | Type-safe form validation with result builders |
