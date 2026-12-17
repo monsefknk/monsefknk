@@ -15,6 +15,9 @@ Small, open-source fixes for everyday Mac annoyances: native, public APIs only, 
 | [**Hush**](https://github.com/monsefknk/Hush) | One shortcut mutes every microphone (tap to toggle, hold to talk) and shows who's listening |
 | [**Harbor**](https://github.com/monsefknk/Harbor) | Every dev server on localhost in the menu bar: project, stack and LAN exposure, then open or stop it |
 | [**Scrub**](https://github.com/monsefknk/Scrub) | CLI for macOS and Linux that reclaims stale `node_modules`, `target`, `.build`, DerivedData and venvs |
+| [**Redact**](https://github.com/monsefknk/Redact) | Paste a screenshot; emails, API keys, card numbers and faces get covered on-device before you share it |
+| [**Runaway**](https://github.com/monsefknk/Runaway) | Menu bar alert when a process keeps burning CPU on battery, with one click to quit it |
+| [**Vet**](https://github.com/monsefknk/Vet) | Check a Mac app before you trust it: signer, notarization, Rosetta, entitlements, what it installs |
 | [**Brim**](https://github.com/monsefknk/Brim) | MacBook notch app: focus timer, file shelf and live peeks, using public APIs only |
 
 #### 📱 Apps
@@ -41,6 +44,8 @@ Small, open-source fixes for everyday Mac annoyances: native, public APIs only, 
 
 | | |
 |---|---|
+| [**Rook**](https://github.com/monsefknk/Rook) | Chess engine: play in the terminal or any UCI GUI; bitboard move generator checked against published perft counts |
+| [**Frame**](https://github.com/monsefknk/Frame) | Raw App Store screenshots → framed marketing images at upload-ready sizes, from the command line |
 | [**Palette**](https://github.com/monsefknk/Palette) | ⌘K command palette + fzf-style fuzzy matcher (DP, verified by brute force) |
 | [**Diffable**](https://github.com/monsefknk/Diffable) | Myers' O(ND) diff algorithm with SwiftUI diff views |
 | [**Typecast**](https://github.com/monsefknk/Typecast) | JSON → Swift `Codable` generator with its own JSON parser |
