@@ -20,6 +20,7 @@ Small, open-source fixes for everyday Mac annoyances: native, public APIs only, 
 | [**Vet**](https://github.com/monsefknk/Vet) | Check a Mac app before you trust it: signer, notarization, Rosetta, entitlements, what it installs |
 | [**Juice**](https://github.com/monsefknk/Juice) | Battery health, cycles, why it isn't charging, and what your charger actually negotiated, from the terminal |
 | [**Ghosts**](https://github.com/monsefknk/Ghosts) | What runs in the background on your Mac, and the launch agents that deleted apps left behind |
+| [**homebrew-tap**](https://github.com/monsefknk/homebrew-tap) | `brew install monsefknk/tap/<tool>` for all seven command-line tools above, tested on a clean runner |
 | [**Brim**](https://github.com/monsefknk/Brim) | MacBook notch app: focus timer, file shelf and live peeks, using public APIs only |
 
 #### 📱 Apps
