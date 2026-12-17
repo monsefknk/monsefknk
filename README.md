@@ -18,6 +18,7 @@ Small, open-source fixes for everyday Mac annoyances: native, public APIs only, 
 | [**Redact**](https://github.com/monsefknk/Redact) | Paste a screenshot; emails, API keys, card numbers and faces get covered on-device before you share it |
 | [**Runaway**](https://github.com/monsefknk/Runaway) | Menu bar alert when a process keeps burning CPU on battery, with one click to quit it |
 | [**Vet**](https://github.com/monsefknk/Vet) | Check a Mac app before you trust it: signer, notarization, Rosetta, entitlements, what it installs |
+| [**Juice**](https://github.com/monsefknk/Juice) | Battery health, cycles, why it isn't charging, and what your charger actually negotiated, from the terminal |
 | [**Brim**](https://github.com/monsefknk/Brim) | MacBook notch app: focus timer, file shelf and live peeks, using public APIs only |
 
 #### 📱 Apps
