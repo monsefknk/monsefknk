@@ -45,6 +45,7 @@ Small, open-source fixes for everyday Mac annoyances: native, public APIs only, 
 | | |
 |---|---|
 | [**Rook**](https://github.com/monsefknk/Rook) | Chess engine: play in the terminal or any UCI GUI; bitboard move generator checked against published perft counts |
+| [**Loud**](https://github.com/monsefknk/Loud) | Loudness meter (BS.1770, EBU R 128): LUFS, range and true peak for any audio or video, checked against the EBU test signals |
 | [**Frame**](https://github.com/monsefknk/Frame) | Raw App Store screenshots → framed marketing images at upload-ready sizes, from the command line |
 | [**Palette**](https://github.com/monsefknk/Palette) | ⌘K command palette + fzf-style fuzzy matcher (DP, verified by brute force) |
 | [**Diffable**](https://github.com/monsefknk/Diffable) | Myers' O(ND) diff algorithm with SwiftUI diff views |
